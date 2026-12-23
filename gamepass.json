@@ -1,8 +1,13 @@
 {
   "rewards": [
-    { "nama": "Lencana Pemula", "poin": 500, "skin": 1, "peluru": "shot_blue" },
-    { "nama": "Lencana Pilot", "poin": 1000, "skin": 2, "peluru": "shot_fire" },
-    { "nama": "Lencana Kapten", "poin": 3000, "skin": 3, "peluru": "shot_green" },
-    { "nama": "Lencana Legenda", "poin": 5000, "skin": 4, "peluru": "shot_yellow" }
+    {"nama": "Hadiah 1", "poin": 500, "skin": 10, "peluru": "shot_blue", "musuh": 0},
+    {"nama": "Hadiah 2", "poin": 1000, "skin": 11, "peluru": "shot_fire", "musuh": 1},
+    {"nama": "Hadiah 3", "poin": 2000, "skin": 12, "peluru": "shot_green", "musuh": 2},
+    {"nama": "Hadiah 4", "poin": 3000, "skin": 13, "peluru": "shot_yellow", "musuh": 3},
+    {"nama": "Hadiah 5", "poin": 4000, "skin": 14, "peluru": "shot_blue", "musuh": 4},
+    {"nama": "Hadiah 6", "poin": 5000, "skin": 15, "peluru": "shot_fire", "musuh": 5},
+    {"nama": "Hadiah 7", "poin": 6000, "skin": 16, "peluru": "shot_green", "musuh": 6},
+    {"nama": "Hadiah 8", "poin": 8000, "skin": 17, "peluru": "shot_yellow", "musuh": 7},
+    {"nama": "Hadiah 9", "poin": 10000, "skin": 18, "peluru": "shot_blue", "musuh": 8}
   ]
 }
