@@ -1,0 +1,8 @@
+{
+  "rewards": [
+    { "nama": "Lencana Pemula", "poin": 500 },
+    { "nama": "Lencana Pilot", "poin": 1000 },
+    { "nama": "Lencana Kapten", "poin": 3000 },
+    { "nama": "Lencana Legenda", "poin": 5000 }
+  ]
+}
