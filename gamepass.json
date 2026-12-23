@@ -1,8 +1,8 @@
 {
   "rewards": [
-    { "nama": "Lencana Pemula", "poin": 500 },
-    { "nama": "Lencana Pilot", "poin": 1000 },
-    { "nama": "Lencana Kapten", "poin": 3000 },
-    { "nama": "Lencana Legenda", "poin": 5000 }
+    { "nama": "Lencana Pemula", "poin": 500, "skin": 1, "peluru": "shot_blue" },
+    { "nama": "Lencana Pilot", "poin": 1000, "skin": 2, "peluru": "shot_fire" },
+    { "nama": "Lencana Kapten", "poin": 3000, "skin": 3, "peluru": "shot_green" },
+    { "nama": "Lencana Legenda", "poin": 5000, "skin": 4, "peluru": "shot_yellow" }
   ]
 }
